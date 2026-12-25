@@ -23,7 +23,7 @@ I used AI to generate daily business scenarios, which involved everything from w
 
 | Daily Business Scenario | Feedback on My Decisions |
 | :---: | :---: |
-| <img src="assets/gif_1.gif" width="400"> | <img src="assets/gif_2.gif" width="400"> |
+| <img src="assets/gif_1.gif" width="350"> | <img src="assets/gif_2.gif" width="350"> |
 
 As I became more familiar with bookkeeping, the workbook gradually developed:
 
