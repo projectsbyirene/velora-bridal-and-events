@@ -24,7 +24,7 @@ Inspired by the Imagine fashion games I used to enjoy, I took on the role of the
 I used AI to generate daily business scenarios, which involved everything from walk-in sales to overdue invoices and missing payments. I would record the relevant information in Excel, make decisions and receive feedback on how I handled each situation.
 
 <p align="center">
-<img src="assets/business_scenario.gif" width="700" alt="An example of a daily business scenario">
+<img src="assets/imgage_1.gif" width="700" alt="An example of a daily business scenario">
 </p>
 
 As I became more familiar with bookkeeping, the workbook gradually developed:
@@ -45,11 +45,11 @@ AI wasn't always consistent with the information it generated. This could be fru
 Over the course of a month, I developed a workbook that allowed me to track the financial activity of a small fictional business.
 
 <p align="center">
-<img src="assets/receipts.png" width="850" alt="Receipts worksheet">
+<img src="assets/image_1.png" width="850" alt="Receipts worksheet">
 </p>
 
 <p align="center">
-<img src="assets/bank_ledger.png" width="850" alt="Bank ledger worksheet">
+<img src="assets/image_2.png" width="850" alt="Bank ledger worksheet">
 </p>
 
 Tasks that initially required a lot of thought eventually became routine. I went from questioning where a transaction belonged to investigating patterns in delayed payments and weaknesses in business processes.
