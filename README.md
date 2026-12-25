@@ -15,17 +15,15 @@ But because I'm extra, I created a whole business to go with it.
 
 Inspired by the Imagine fashion games I used to enjoy, I took on the role of the accountant of a fictional business specialising in bridalwear, occasionwear and event services.
 
----
-
-<img src="assets/magnifying_glass.png" width="45" align="left">
+<img src="assets/Magnifying_glass.png" width="45" align="left">
 
 ### BEHIND THE BUILD
 
 I used AI to generate daily business scenarios, which involved everything from walk-in sales to overdue invoices and missing payments. I would record the relevant information in Excel, make decisions and receive feedback on how I handled each situation.
 
-<p align="center">
-<img src="assets/imgage_1.gif" width="700" alt="An example of a daily business scenario">
-</p>
+| Daily Business Scenario | Feedback on My Decisions |
+| :---: | :---: |
+| <img src="assets/gif_1.gif" width="400"> | <img src="assets/gif_2.gif" width="400"> |
 
 As I became more familiar with bookkeeping, the workbook gradually developed:
 
@@ -36,8 +34,6 @@ As I became more familiar with bookkeeping, the workbook gradually developed:
 
 AI wasn't always consistent with the information it generated. This could be frustrating, but it taught me to question information rather than automatically accept it.
 
----
-
 <img src="assets/checklist2.png" width="45" align="left">
 
 ### THE FINISHED PRODUCT
@@ -45,16 +41,28 @@ AI wasn't always consistent with the information it generated. This could be fru
 Over the course of a month, I developed a workbook that allowed me to track the financial activity of a small fictional business.
 
 <p align="center">
-<img src="assets/image_1.png" width="850" alt="Receipts worksheet">
+<b>Receipts Worksheet</b>
 </p>
 
 <p align="center">
-<img src="assets/image_2.png" width="850" alt="Bank ledger worksheet">
+<a href="assets/image_1.png">
+<img src="assets/image_1.png" width="650">
+</a>
+</p>
+
+<br>
+
+<p align="center">
+<b>Bank Ledger</b>
+</p>
+
+<p align="center">
+<a href="assets/image_2.png">
+<img src="assets/image_2.png" width="650">
+</a>
 </p>
 
 Tasks that initially required a lot of thought eventually became routine. I went from questioning where a transaction belonged to investigating patterns in delayed payments and weaknesses in business processes.
-
----
 
 <img src="assets/notepad_and_pencil.png" width="45" align="left">
 
