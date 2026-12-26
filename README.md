@@ -9,7 +9,7 @@
 
 ### THE STORY
 
-When I started volunteering as an accounting assistant at my local parish, I knew nothing about accounting. I wanted to practise outside the few hours I volunteered each week, so I thought I'd create some fictional data.
+When I started volunteering as an accounting assistant at my local parish, I knew nothing about accounting. I wanted to practise outside the few hours I volunteered each week, so I thought I'd create some fictional data to do so.
 
 But because I'm extra, I created a whole business to go with it.
 
