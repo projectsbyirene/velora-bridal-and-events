@@ -2,7 +2,7 @@
 <h1 align="center">Velora Bridal &amp; Events</h1>
 
 <p align="center">
-<i>An interactive bookkeeping simulation combining Excel, AI-generated business scenarios and independent learning.</i>
+<i>An interactive bookkeeping simulation combining Excel, AI generated business scenarios and independent learning.</i>
 </p>
 
 <img src="assets/whimsical_book.png" width="45" align="left">
